@@ -9,9 +9,19 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 07:17:22 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 08:57:03 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Unde pot merge dâmbovițenii la Avocatul Poporului pe 9 decembrie]]></title>
+            <description><![CDATA[Audiențele au loc la Consiliul Județean, strada Lt. Stancu Ion nr. 35, între orele 10:00 și 14:00; serviciul este gratuit.]]></description>
+            <link>https://edambovita.ro/post/avocatul-poporului-targoviste-petitii-9-decembrie-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/avocatul-poporului-targoviste-petitii-9-decembrie-2026</guid>
+            <category><![CDATA[Dâmbovița]]></category>
+            <category><![CDATA[Audiențe]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/avocatul-poporului-targoviste-petitii-9-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Evenimentele relevante din Dâmbovița pe 5 decembrie 2026]]></title>
             <description><![CDATA[Pe 5 decembrie 2026, județul Dâmbovița a fost martorul unor progrese semnificative în infrastructură, economie și educație. Aceste evenimente reflectă angajamentul autorităților locale de a sprijini comunitatea și de a îmbunătăți calitatea vieții cetățenilor.]]></description>
@@ -192,15 +202,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/5/5b/Targoviste_city_hall_2.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Audiențe gratuite ale Avocatului Poporului pentru dâmbovițeni, pe 9 decembrie]]></title>
-            <description><![CDATA[Cetățenii pot depune petiții la Consiliul Județean din Târgoviște, pe strada Lt. Stancu Ion 35.]]></description>
-            <link>https://edambovita.ro/post/audiente-gratuite-ale-avocatului-poporului-pentru-damboviteni-pe-9-decembrie</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/audiente-gratuite-ale-avocatului-poporului-pentru-damboviteni-pe-9-decembrie</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/audiente-gratuite-ale-avocatului-poporului-pentru-damboviteni-pe-9-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
