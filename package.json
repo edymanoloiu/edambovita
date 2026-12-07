@@ -6,7 +6,7 @@
   "scripts": {
     "generate:rss": "node scripts/generate-rss.js",
     "generate:posts": "node scripts/generate-posts-json.js",
-    "prebuild": "npm run generate:posts && npm run generate:evergreen && npm run generate:search && npm run content:validate && npm run generate:homepage-posts && npm run generate:partner-sitemaps",
+    "prebuild": "npm run generate:posts && npm run generate:evergreen && npm run content:validate && npm run generate:homepage-posts && npm run generate:partner-sitemaps",
     "dev": "next dev --webpack",
     "build": "NODE_ENV=production next build --webpack && node scripts/postbuild.cjs",
     "start": "next start",
@@ -20,7 +20,6 @@
     "cf:build": "opennextjs-cloudflare build",
     "cf:deploy": "opennextjs-cloudflare deploy",
     "cf:upload": "opennextjs-cloudflare upload",
-    "generate:search": "node scripts/generate-search-index.js",
     "content:validate": "node scripts/content-validate.js",
     "content:report": "node scripts/content-report.js",
     "links:check": "node scripts/links-check.js",

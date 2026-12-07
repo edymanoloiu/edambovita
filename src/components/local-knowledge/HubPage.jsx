@@ -49,8 +49,6 @@ const HubPage = ({
 						<Link href="/ghidul-orasului/">Ghidul orașului</Link>
 						{' · '}
 						<Link href={`/categorie/${publication.categorySlug}/`}>Ultimele știri</Link>
-						{' · '}
-						<Link href="/cauta/">Căutare</Link>
 					</p>
 				</div>
 			</main>
