@@ -1,7 +1,6 @@
-// updated open-next.config.ts to disable incremental cache
 import { defineCloudflareConfig } from "@opennextjs/cloudflare/config";
+import staticAssetsIncrementalCache from "@opennextjs/cloudflare/overrides/incremental-cache/static-assets-incremental-cache";
 
 export default defineCloudflareConfig({
-	// Use the built-in no-op cache override; "dummy" resolves to a disabled incremental cache.
-	incrementalCache: "dummy",
+	incrementalCache: staticAssetsIncrementalCache,
 });
