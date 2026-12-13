@@ -9,9 +9,18 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 20:04:47 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 13:50:07 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Elicopter MAI folosit la o acțiune rutieră în județul Dâmbovița]]></title>
+            <description><![CDATA[IPJ a anunțat supravegherea din aer în 9 decembrie; echipajele de pe șosele urmau să verifice abaterile semnalate.]]></description>
+            <link>https://edambovita.ro/post/dambovita-trafic-supraveghere-elicopter-9-decembrie-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/dambovita-trafic-supraveghere-elicopter-9-decembrie-2026</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/dambovita-trafic-supraveghere-elicopter-9-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Cultura la Târgoviște: Evenimente Cheie din 12 Decembrie 2026]]></title>
             <description><![CDATA[Pe 12 decembrie 2026, Târgoviște a fost gazda unor evenimente culturale deosebite, incluzând proiecții de film, concerte de Crăciun și expoziții, toate menite să îmbogățească viața artistică a comunității.]]></description>
@@ -195,16 +204,6 @@
             <category><![CDATA[Azi in Targoviste]]></category>
             <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscopul zilei: ce îți rezervă astrele azi, în funcție de zodie – 08 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 08 decembrie 2026 Astăzi, 8 decembrie 2026: interpretarea este bazată pe tendințele astrologice observabile și oferă repere practice, nu predicții absolute. Abordați recomandările ca sugestii pentru gestionarea deciziilor de azi. Berbec General: Pe baza tranzitelor curente, Berbecii pot resimți nevoia de a pune ordine în proiectele în curs. Este un moment prielnic]]></description>
-            <link>https://edambovita.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-08-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-08-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
