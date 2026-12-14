@@ -59,6 +59,7 @@ const PostFormatText = ({ postData, allData }) => {
 											padding: '0.75rem 1rem',
 											borderLeft: '3px solid #d0d7de',
 											background: '#f6f8fa',
+											color: '#1f2937',
 										}}
 									>
 										<strong>Transparență AI:</strong> Acest material poate fi redactat sau structurat cu ajutorul unor instrumente AI și este verificat editorial înainte de publicare. Imaginile generate sau modificate cu AI sunt folosite cu rol ilustrativ.
