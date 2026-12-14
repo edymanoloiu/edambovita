@@ -1,4 +1,5 @@
 import Link from "next/link";
+import MenuData from "../../data/menu/HeaderMenu.json";
 import Offcanvas from 'react-bootstrap/Offcanvas';
 import SocialLink from "../../data/social/SocialLink.json";
 
@@ -9,6 +10,20 @@ const OffcanvasMenu = ({ ofcshow, ofcHandleClose }) => {
 			<div className="side-nav">
 				<div className="side-nav-inner nicescroll-container">
 					<div className="side-nav-content">
+                        <ul className="compact-news-menu" aria-label="Secțiuni">
+                            {MenuData.map((item) => (
+                                <li key={item.path}>
+                                    <Link href={item.path} onClick={ofcHandleClose}>{item.label}</Link>
+                                    {item.submenu && (
+                                        <ul className="compact-news-submenu">
+                                            {item.submenu.map((child) => (
+                                                <li key={child.subpath}><Link href={child.subpath} onClick={ofcHandleClose}>{child.sublabel}</Link></li>
+                                            ))}
+                                        </ul>
+                                    )}
+                                </li>
+                            ))}
+                        </ul>
 						<div className="row ">
 							<div className="col-lg-6">
 								<ul className="main-navigation side-navigation list-inline flex-column">
