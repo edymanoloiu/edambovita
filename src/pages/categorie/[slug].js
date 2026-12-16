@@ -81,6 +81,18 @@ export async function getServerSideProps({ params }) {
 		'tags'
 	]);
 
+	// These archive categories include older posts that were filed under local news.
+	const topic = {
+		"horoscop": ["Horoscop", /^(?:horoscop|astrele-azi-horoscop|ce-spun-astrele-azi-horoscop)(?:-|$)/],
+		"ce-s-a-intamplat-ieri": ["Ce s-a întâmplat ieri", /^ce-s-a-intamplat-ieri(?:-|$)/],
+		"evenimentele-zilei": ["Evenimentele zilei", /^(?:cele-mai-importante-evenimente-culturale-din|evenimentele-zilei|activitati-si-evenimente-din)(?:-|$)/],
+	}[postParams];
+	if (topic) {
+		for (const post of allPosts) {
+			if (post.cate === topic[0] || topic[1].test(post.slug || "")) post.cate = topic[0];
+		}
+	}
+
 	const getCategoryData = allPosts.filter(post => !isRecomandarePost(post) && slugify(post.cate.toLowerCase()) === postParams);
 	const postData = getCategoryData;
 
