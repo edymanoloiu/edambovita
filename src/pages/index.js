@@ -38,17 +38,28 @@ const HomeOne = ({ allPosts, localPosts, culturePosts, sitemaps }) => {
 				twitterDescription={publication.seo.twitter.description}
 			/>
 			<HeaderOne />
-			<section className="container" aria-label="Rubrici zilnice" style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", paddingTop: "1rem", paddingBottom: "1rem" }}>
-				<a href="/categorie/horoscop" style={{ display: "inline-block", padding: "0.55rem 0.9rem", border: "1px solid #d5d9de", borderRadius: "999px", background: "#f8f9fa", color: "#26313d", fontWeight: 600, fontSize: "0.9rem" }}>Horoscop</a>
-				<a href="/categorie/ce-s-a-intamplat-ieri" style={{ display: "inline-block", padding: "0.55rem 0.9rem", border: "1px solid #d5d9de", borderRadius: "999px", background: "#f8f9fa", color: "#26313d", fontWeight: 600, fontSize: "0.9rem" }}>Ce s-a întâmplat ieri</a>
-				<a href="/categorie/evenimentele-zilei" style={{ display: "inline-block", padding: "0.55rem 0.9rem", border: "1px solid #d5d9de", borderRadius: "999px", background: "#f8f9fa", color: "#26313d", fontWeight: 600, fontSize: "0.9rem" }}>Evenimentele zilei</a>
-			</section>
 			<WeboratoryTimesHome
 				localPosts={localPosts}
 				culturePosts={culturePosts}
 				nationalPosts={nationalPosts}
 				sitemaps={sitemaps}
 			/>
+			<section aria-label="Cele mai utile pagini" style={{ background: "#f4f4f4", padding: "4rem max(1.5rem, calc((100% - 1200px) / 2))" }}>
+				<h2 style={{ fontSize: "2rem", borderBottom: "4px solid #ef304a", paddingBottom: "1rem", marginBottom: "1rem" }}>Cele mai utile pagini</h2>
+				<p style={{ color: "#666", marginBottom: "2rem" }}>Horoscop, știrile de ieri și evenimentele de astăzi.</p>
+				<div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "1.25rem" }}>
+					{[
+						{ href: "/categorie/horoscop", title: "Horoscop", desc: "Previziuni și recomandări pentru fiecare zodie." },
+						{ href: "/categorie/ce-s-a-intamplat-ieri", title: "Ce s-a întâmplat ieri", desc: "Rezumatul știrilor din ziua precedentă." },
+						{ href: "/categorie/evenimentele-zilei", title: "Evenimentele zilei", desc: "Agenda și evenimentele de astăzi." },
+					].map((item) => (
+						<a key={item.href} href={item.href} style={{ minHeight: "180px", padding: "1.5rem", borderRadius: "3px", background: "linear-gradient(180deg, #1d3859, #030914)", color: "#fff", display: "flex", flexDirection: "column", justifyContent: "flex-end", textDecoration: "none" }}>
+							<strong style={{ fontSize: "1.5rem", lineHeight: 1.2, marginBottom: "0.5rem" }}>{item.title}</strong>
+							<span>{item.desc}</span>
+						</a>
+					))}
+				</div>
+			</section>
 			<FooterOne />
 		</>
 	);
