@@ -9,6 +9,10 @@ import WidgetAd from "../../components/widget/WidgetAd";
 import WidgetPost from "../../components/widget/WidgetPost";
 import PostLayoutTwo from "../../components/post/layout/PostLayoutTwo";
 
+const hasDailyDate = (title) => /\b\d{1,2}\s+(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\s+20\d{2}\b/i.test(title || "");
+const isDailyEventsTitle = (title) => hasDailyDate(title) && /^(?:evenimente(?:le)?\b|agenda culturală(?=\s|:|$)|cultur[ăa](?=\s|:|$)|.+se îmbracă în cultură(?=\s|:|$))|:\s*evenimente(?:le)?\b/i.test(title || "");
+const isDailyRecapTitle = (title) => hasDailyDate(title) && /^(?:știri din județul\b|incidente (?:și )?(?:evenimente|majore|notabile)\b)/i.test(title || "");
+
 const PostCategory = ({ postData, allPosts }) => {
 	const cateContent = postData[0];
 
@@ -83,13 +87,13 @@ export async function getServerSideProps({ params }) {
 
 	// These archive categories include older posts that were filed under local news.
 	const topic = {
-		"horoscop": ["Horoscop", /^(?:horoscop|astrele-azi-horoscop|ce-spun-astrele-azi-horoscop)(?:-|$)/],
-		"ce-s-a-intamplat-ieri": ["Ce s-a întâmplat ieri", /^ce-s-a-intamplat-ieri(?:-|$)/],
-		"evenimentele-zilei": ["Evenimentele zilei", /^(?:cele-mai-importante-evenimente-culturale-din|evenimentele-zilei|activitati-si-evenimente-din)(?:-|$)/],
+		"horoscop": ["Horoscop", /^(?:horoscop(?:ul)?|astrele-azi-horoscop(?:ul)?|ce-spun-astrele-azi-horoscop(?:ul)?)(?:-|$)/],
+		"ce-s-a-intamplat-ieri": ["Ce s-a întâmplat ieri", /^(?:ce-s-a-intamplat-ieri|rezumatul-evenimentelor-din)(?:-|$)/],
+		"evenimentele-zilei": ["Evenimentele zilei", /^(?:cele-mai-importante-evenimente-culturale-din|evenimentele-(?:zilei|din|de-pe|relevante|semnificative|notabile|culturale)|evenimente-culturale-de-marca|agenda-culturala|cultura-in-.+-evenimentele-cheie|evenimente-si-(?:noutati-locale|informatii-utile)|activitati-si-evenimente-din)(?:-|$)/],
 	}[postParams];
 	if (topic) {
 		for (const post of allPosts) {
-			if (post.cate === topic[0] || topic[1].test(post.slug || "")) post.cate = topic[0];
+			if (post.cate === topic[0] || (topic[1].test(post.slug || "") || (topic[0] === "Horoscop" && /horoscop/i.test(post.title || "")) || (topic[0] === "Ce s-a întâmplat ieri" && isDailyRecapTitle(post.title)) || (topic[0] === "Evenimentele zilei" && isDailyEventsTitle(post.title)))) post.cate = topic[0];
 		}
 	}
 

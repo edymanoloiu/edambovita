@@ -11,9 +11,15 @@ import publication from "../data/publication";
 import site from "../data/weboratorySite";
 
 // Keep recurring daily filler out of the homepage without removing article URLs.
+const hasDailyDate = (title) => /\b\d{1,2}\s+(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\s+20\d{2}\b/i.test(title || "");
+const isDailyEventsTitle = (title) => hasDailyDate(title) && /^(?:evenimente(?:le)?\b|agenda culturală(?=\s|:|$)|cultur[ăa](?=\s|:|$)|.+se îmbracă în cultură(?=\s|:|$))|:\s*evenimente(?:le)?\b/i.test(title || "");
+const isDailyRecapTitle = (title) => hasDailyDate(title) && /^(?:știri din județul\b|incidente (?:și )?(?:evenimente|majore|notabile)\b)/i.test(title || "");
 const isHomepageNews = (post) => {
   const slug = String(post?.slug || "").toLowerCase();
-  return !/^(?:horoscop|astrele-azi-horoscop|ce-spun-astrele-azi-horoscop|ce-s-a-intamplat-ieri|cele-mai-importante-evenimente-culturale-din|evenimentele-zilei|activitati-si-evenimente-din)(?:-|$)/.test(slug);
+  if (/horoscop/i.test(post?.title || "")) return false;
+  if (isDailyEventsTitle(post?.title) || isDailyRecapTitle(post?.title)) return false;
+  if (["Horoscop", "Ce s-a întâmplat ieri", "Evenimentele zilei"].includes(post?.cate) || ["horoscop", "ce-s-a-intamplat-ieri", "evenimentele-zilei"].includes(post?.categorySlug)) return false;
+  return !/^(?:horoscop(?:ul)?|astrele-azi-horoscop(?:ul)?|ce-spun-astrele-azi-horoscop(?:ul)?|ce-s-a-intamplat-ieri|rezumatul-evenimentelor-din|cele-mai-importante-evenimente-culturale-din|evenimentele-(?:zilei|din|de-pe|relevante|semnificative|notabile|culturale)|evenimente-culturale-de-marca|agenda-culturala|cultura-in-.+-evenimentele-cheie|evenimente-si-(?:noutati-locale|informatii-utile)|activitati-si-evenimente-din)(?:-|$)/.test(slug);
 };
 const getAllPosts = (...args) => readGetAllPosts(...args).filter(isHomepageNews);
 const getHomepagePosts = async (...args) => (await readGetHomepagePosts(...args)).filter(isHomepageNews);
