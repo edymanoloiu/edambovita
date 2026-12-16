@@ -9,9 +9,18 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 16:25:33 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 19:09:14 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Termen pentru actualizarea chiriilor ANL la Târgoviște, 31 ianuarie 2027]]></title>
+            <description><![CDATA[Titularii contractelor trebuie să prezinte veniturile nete din ultimele 12 luni pentru adulții din familie.]]></description>
+            <link>https://edambovita.ro/post/termen-venituri-chiriasi-anl-targoviste-2027</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/termen-venituri-chiriasi-anl-targoviste-2027</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/termen-venituri-chiriasi-anl-targoviste-2027.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Doi șoferi răniți într-un accident pe bulevardul I.C. Brătianu din Târgoviște]]></title>
             <description><![CDATA[Conducătorii auto, de 78 și 26 de ani, au ajuns la spital; polițiștii cercetează împrejurările coliziunii.]]></description>
@@ -193,16 +202,6 @@
             <category><![CDATA[Azi in Targoviste]]></category>
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astrele azi: horoscop zilnic complet pentru toate zodiile – 08 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 08 decembrie 2026 Berbec General: Interpretare astrologică: astăzi există o tendință spre activitate și clarificare, dar nu e o certitudine universală; evaluați faptele înainte de a acționa. Puteți simți impulsul de a rezolva probleme rămase restante; planificați pași concreți și verificați informațiile disponibile. Evitați deciziile luate exclusiv sub presiune emoțională. Dragoste: În]]></description>
-            <link>https://edambovita.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-08-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-08-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
