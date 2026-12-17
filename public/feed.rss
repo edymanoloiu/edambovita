@@ -9,9 +9,18 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 19:09:14 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:16:20 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Programul drumurilor județene din Dâmbovița: asfalt, rigole și pod provizoriu]]></title>
+            <description><![CDATA[Între 14 și 20 decembrie sunt anunțate intervenții pe DJ 710A, DJ 702G, DJ 601A și DJ 716; rămân restricții spre Padina.]]></description>
+            <link>https://edambovita.ro/post/drumuri-dambovita-program-saptamana-14-20-decembrie</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/drumuri-dambovita-program-saptamana-14-20-decembrie</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/drumuri-dambovita-program-saptamana-14-20-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Termen pentru actualizarea chiriilor ANL la Târgoviște, 31 ianuarie 2027]]></title>
             <description><![CDATA[Titularii contractelor trebuie să prezinte veniturile nete din ultimele 12 luni pentru adulții din familie.]]></description>
@@ -193,16 +202,6 @@
             <category><![CDATA[Azi in Targoviste]]></category>
             <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscopul zilei: ce îți rezervă astrele azi, în funcție de zodie – 09 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 09 decembrie 2026 Berbec General: Din perspectivă astrologică, ziua favorizează inițiative clare și reducerea ambiguității. Evită deciziile impulsive: câteva minute de reflecție te pot scuti de corecții ulterioare. Fapt: responsabilitățile curente necesită atenție; estimare: dacă prioritizezi, poți obține progrese vizibile. În investigare rămâne impactul unor propuneri pe termen lung, evaluat mai bine]]></description>
-            <link>https://edambovita.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-09-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/horoscopul-zilei-ce-iti-rezerva-astrele-azi-in-functie-de-zodie-09-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
