@@ -33,7 +33,7 @@ function MyApp({ Component, pageProps }) {
 
 	useEffect(() => {
 		const handleRouteChange = (url) => {
-			if (hasConsent && typeof window.gtag === "function") window.gtag('config', 'G-HY8QSX61C4', { page_path: url });
+			if ((hasConsent || document.getElementById("consent-analytics-script")) && typeof window.gtag === "function") window.gtag('config', 'G-HY8QSX61C4', { page_path: url });
 		};
 		router.events.on('routeChangeComplete', handleRouteChange);
 		return () => router.events.off('routeChangeComplete', handleRouteChange);
