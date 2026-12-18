@@ -3,14 +3,15 @@ import "../styles/style.css";
 import "../styles/breaking-news-2.css";
 import "../styles/times-magazine.css";
 import Script from 'next/script'
-import ConsentFooter from "../components/consentFooter";
+import ConsentFooter, { getConsentPreferences } from "../components/consentFooter";
 import { useRouter } from 'next/router';
 import { useEffect, useState } from 'react';
 
 function MyApp({ Component, pageProps }) {
 	const [hasConsent, setHasConsent] = useState(false);
 	useEffect(() => {
-		setHasConsent(document.cookie.split("; ").some((cookie) => cookie === "trConsent=true"));
+		const consent = getConsentPreferences();
+		setHasConsent(Boolean(consent?.analytics && consent?.marketing));
 	}, []);
 	const router = useRouter();
 

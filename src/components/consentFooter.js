@@ -9,6 +9,17 @@ function legacyConsent() {
   return document.cookie.split("; ").some((item) => item === `${COOKIE_NAME}=true`);
 }
 
+export function getConsentPreferences() {
+  let stored;
+  try { stored = JSON.parse(localStorage.getItem(PREF_KEY)); } catch (_) { /* invalid preference */ }
+  if (stored && typeof stored.analytics === "boolean" && typeof stored.marketing === "boolean") return stored;
+  if (!legacyConsent()) return null;
+
+  const accepted = { analytics: true, marketing: true };
+  try { localStorage.setItem(PREF_KEY, JSON.stringify(accepted)); } catch (_) { /* legacy cookie remains authoritative */ }
+  return accepted;
+}
+
 function loadOptionalScripts({ analytics, marketing }) {
   if (analytics && GA_ID && !document.getElementById("consent-analytics-script")) {
     window.dataLayer = window.dataLayer || [];
@@ -64,13 +75,10 @@ export default function ConsentFooter({ onAccept }) {
   useEffect(() => {
     setColors(theme());
     setReady(true);
-    let stored;
-    try { stored = JSON.parse(localStorage.getItem(PREF_KEY)); } catch (_) { /* invalid old preference */ }
-    if (stored && typeof stored.analytics === "boolean" && typeof stored.marketing === "boolean") {
+    const stored = getConsentPreferences();
+    if (stored) {
       setChoices(stored);
       if (!stored.analytics || !stored.marketing) loadOptionalScripts(stored);
-    } else if (legacyConsent()) {
-      setChoices({ analytics: true, marketing: true });
     } else {
       setOpen(true);
     }
