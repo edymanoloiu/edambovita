@@ -9,9 +9,38 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 13:51:22 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 10:44:35 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Accident mortal în Petrești: un camion aflat în marșarier ar fi lovit o femeie pe DN 61]]></title>
+            <description><![CDATA[Victima avea 51 de ani. Șoferul, de 45 de ani, ar fi plecat de la locul accidentului și a fost găsit de polițiști la scurt timp.]]></description>
+            <link>https://edambovita.ro/post/accident-mortal-petresti-dn61-mers-inapoi-camion-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/accident-mortal-petresti-dn61-mers-inapoi-camion-2026</guid>
+            <category><![CDATA[Petrești]]></category>
+            <category><![CDATA[Accident mortal]]></category>
+            <category><![CDATA[IPJ Dâmbovița]]></category>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/accident-mortal-petresti-dn61-mers-inapoi-camion-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimente culturale de neratat în Târgoviște - 18 decembrie 2026]]></title>
+            <description><![CDATA[Pe 18 decembrie 2026, Târgoviște găzduiește o serie de evenimente culturale diverse, inclusiv concerte, spectacole de teatru și târguri de sărbători, oferind comunității o experiență memorabilă în spiritul Crăciunului.]]></description>
+            <link>https://edambovita.ro/post/evenimente-culturale-de-neratat-in-targoviste-18-decembrie-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/evenimente-culturale-de-neratat-in-targoviste-18-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/5/5b/Targoviste_city_hall_2.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimentele din județul Dâmbovița pe 18 decembrie 2026]]></title>
+            <description><![CDATA[Ieri, 18 decembrie 2026, județul Dâmbovița a fost scena unor vizite oficiale importante, lucrări de infrastructură și evenimente politice semnificative. Detalii despre incidente, economie și educație sunt incluse în acest rezumat.]]></description>
+            <link>https://edambovita.ro/post/evenimentele-din-judetul-dambovita-pe-18-decembrie-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/evenimentele-din-judetul-dambovita-pe-18-decembrie-2026</guid>
+            <category><![CDATA[Azi in Targoviste]]></category>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Programul drumurilor județene din Dâmbovița: asfalt, rigole și pod provizoriu]]></title>
             <description><![CDATA[Între 14 și 20 decembrie sunt anunțate intervenții pe DJ 710A, DJ 702G, DJ 601A și DJ 716; rămân restricții spre Padina.]]></description>
@@ -20,6 +49,16 @@
             <category><![CDATA[Știri locale]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/drumuri-dambovita-program-saptamana-14-20-decembrie.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Programarea la Casa de Pensii Dâmbovița: ce trebuie pregătit înainte de vizită]]></title>
+            <description><![CDATA[Persoanele cu rezervare în portalul CNPP au prioritate la intervalul ales. Pentru cine nu are cont, instituția națională explică trei căi de înregistrare.]]></description>
+            <link>https://edambovita.ro/post/programare-cnpp-dambovita-prioritate-casa-pensii-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/programare-cnpp-dambovita-prioritate-casa-pensii-2026</guid>
+            <category><![CDATA[Dâmbovița]]></category>
+            <category><![CDATA[Servicii publice]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/casa-pensii-dambovita-programari-online-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Termen pentru actualizarea chiriilor ANL la Târgoviște, 31 ianuarie 2027]]></title>
@@ -161,47 +200,6 @@
             <category><![CDATA[IPJ Dâmbovița]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/gaesti-accident-dn61-sofer-ranit.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Un bărbat a murit într-un accident pe DN 61, la Greci]]></title>
-            <description><![CDATA[Poliția Dâmbovița anchetează un accident în care o autoutilitară a intrat într-un ansamblu rutier. Șoferul autoutilitarei a decedat.]]></description>
-            <link>https://edambovita.ro/post/greci-dn61-accident-mortal-8-decembrie</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/greci-dn61-accident-mortal-8-decembrie</guid>
-            <category><![CDATA[Greci]]></category>
-            <category><![CDATA[Găești]]></category>
-            <category><![CDATA[accident rutier]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/greci-dn61-accident-mortal-8-decembrie.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Coliziune între două mașini pe I.C. Brătianu, în Târgoviște. Ambii șoferi au ajuns la spital]]></title>
-            <description><![CDATA[Accidentul s-a produs pe 8 decembrie. Polițiștii au deschis dosar penal pentru vătămare corporală din culpă.]]></description>
-            <link>https://edambovita.ro/post/targoviste-accident-ic-bratianu-doi-soferi-raniti</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/targoviste-accident-ic-bratianu-doi-soferi-raniti</guid>
-            <category><![CDATA[Târgoviște]]></category>
-            <category><![CDATA[accidente rutiere]]></category>
-            <category><![CDATA[I.C. Brătianu]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/targoviste-accident-ic-bratianu-doi-soferi-raniti.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astrele azi: horoscop zilnic complet pentru toate zodiile – 09 decembrie 2026]]></title>
-            <description><![CDATA[Horoscoc zilnic – 09 decembrie 2026 Berbec General: Ziua aduce claritate în privința priorităților; dacă aveți decizii de luat, verificați informațiile înainte de a le pune în aplicare. Contextul profesional poate cere adaptare rapidă, dar rețineți că schimbările bine planificate sunt mai eficiente decât reacțiile impulsive. Dragoste: Comunicarea directă funcționează azi mai bine decât gesturile]]></description>
-            <link>https://edambovita.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-09-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-09-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente majore în Dâmbovița - 9 decembrie 2026]]></title>
-            <description><![CDATA[Pe 9 decembrie 2026, județul Dâmbovița a fost scena unor incidente notabile, inclusiv un accident rutier pe DN 61 și demararea unui parc fotovoltaic de amploare. În plus, problemele legate de muncă nedeclarată au fost abordate prin controale extinse.]]></description>
-            <link>https://edambovita.ro/post/evenimente-majore-in-dambovita-9-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/evenimente-majore-in-dambovita-9-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
