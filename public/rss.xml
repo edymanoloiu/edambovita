@@ -9,7 +9,7 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 10:49:31 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 11:06:50 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -22,6 +22,15 @@
             <category><![CDATA[ghiduri auto]]></category>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
             <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Proiectul Chindia și Zoo Târgoviște intră într-o verificare financiară independentă]]></title>
+            <description><![CDATA[Municipalitatea primește oferte până pe 29 decembrie pentru servicii aferente investiției SMIS 335733.]]></description>
+            <link>https://edambovita.ro/post/chindia-zoo-audit-financiar-proiect-achizitie-targoviste</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/chindia-zoo-audit-financiar-proiect-achizitie-targoviste</guid>
+            <category><![CDATA[Actualitate]]></category>
+            <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/chindia-zoo-audit-financiar-proiect-achizitie-targoviste.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Evenimente deosebite în Dâmbovița pe 19 decembrie 2026]]></title>
@@ -184,16 +193,6 @@
             <description><![CDATA[Horoscop zilnic – 11 decembrie 2026 Berbec General: Ziua aduce claritate în priorități: este un moment potrivit pentru a revizui sarcinile neterminate și a stabili pași practici. Observațiile astrologice arată o nevoie de disciplină mai mult decât de impulsivitate; abordați proiectele cu pași mărunți și termene realiste. Evitați deciziile luate sub presiune imediată; luați timp]]></description>
             <link>https://edambovita.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-11-decembrie-2026</link>
             <guid isPermaLink="true">https://edambovita.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-11-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop zilnic azi – dragoste, bani și sănătate pentru fiecare zodie – 11 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 11 decembrie 2026 Berbec General: Astăzi este util să vă concentrați pe priorități concrete; estimare pe baza dinamismului zilei indică că o decizie practică va produce efecte vizibile pe termen scurt. Dragoste: În plan sentimental, abordările directe funcționează mai bine decât sugestiile vagi; evitați promisiunile pe termen lung fără discuții clare. Bani:]]></description>
-            <link>https://edambovita.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-11-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/horoscop-zilnic-azi-dragoste-bani-si-sanatate-pentru-fiecare-zodie-11-decembrie-2026</guid>
             <category><![CDATA[Azi in Targoviste]]></category>
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
