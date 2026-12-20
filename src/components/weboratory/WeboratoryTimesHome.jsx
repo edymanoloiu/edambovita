@@ -1,3 +1,4 @@
+import { isLocalNewsPost } from "../../../lib/homepagePosts";
 import Link from "next/link";
 import { getPostHref } from "../../../lib/articleRoutes";
 import {
@@ -68,10 +69,10 @@ const WeboratoryTimesHome = ({ localPosts, culturePosts, nationalPosts, sitemaps
 	});
 	const LOCAL_HOME_COUNT = 6;
 	const localCity = sortPostsByDate(
-		dedupedLocal.filter((p) => p.cate === site.localCate || p.isPromo),
+		dedupedLocal.filter((p) => isLocalNewsPost(p, site.localCate) || p.isPromo),
 	);
 	const localCategoryPosts = sortPostsByDate(
-		dedupedLocal.filter((p) => p.cate === site.localCate && !p.isPromo),
+		dedupedLocal.filter((p) => isLocalNewsPost(p, site.localCate) && !p.isPromo),
 	);
 	const evenimente = sortPostsByDate(
 		culturePosts.filter((p) => p.cate === "Evenimente si cultura"),

@@ -2,7 +2,7 @@ import { getAllPosts as readGetAllPosts } from "../../lib/api";
 import { getHomepagePosts as readGetHomepagePosts } from "../../lib/homepagePostsIndex";
 import { fetchPartnerSitemaps } from "../../lib/partnerRssFeeds";
 import { isRecomandarePost, dedupePostsBySlug } from "../../lib/recomandarePosts";
-import { buildLocalPostsWithPromos, sortPostsByDate } from "../../lib/homepagePosts";
+import { buildLocalPostsWithPromos, isLocalNewsPost, sortPostsByDate } from "../../lib/homepagePosts";
 import HeadMeta from "../components/elements/HeadMeta";
 import FooterOne from "../components/footer/FooterOne";
 import HeaderOne from "../components/header/HeaderOne";
@@ -104,7 +104,7 @@ export async function getStaticProps({ res }) {
 
 	const allPosts = [
 		...takeLatest((a) => a.cate === 'Evenimente si cultura'),
-		...takeLatest((a) => a.cate === site.localCate),
+		...takeLatest((a) => isLocalNewsPost(a, site.localCate)),
 		...takeLatest((a) => a.cate === 'Stiri nationale si internationale'),
 		...takeLatest((a) => a.isPromo),
 	];
