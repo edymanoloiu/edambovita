@@ -9,9 +9,28 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 10:29:29 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 11:35:57 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[O pictură pe lemn cu tema „Adorația Magilor”, în atenția publicului la Muzeul de Artă]]></title>
+            <description><![CDATA[Complexul muzeal din Dâmbovița a prezentat lucrarea de secol XVII pentru perioada Crăciunului.]]></description>
+            <link>https://edambovita.ro/post/pictura-secolul-xvii-adoratia-magilor-targoviste</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/pictura-secolul-xvii-adoratia-magilor-targoviste</guid>
+            <category><![CDATA[edambovita]]></category>
+            <category><![CDATA[dambovita]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/pictura-secolul-xvii-adoratia-magilor-targoviste.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimente importante în Dâmbovița pe 21 decembrie 2026]]></title>
+            <description><![CDATA[Pe 21 decembrie 2026, județul Dâmbovița a fost martor la o serie de evenimente semnificative, inclusiv sosirea lui Moș Crăciun în Pucioasa și inițiative locale în domeniul educației și infrastructurii. Iată un rezumat al principalelor noutăți.]]></description>
+            <link>https://edambovita.ro/post/evenimente-importante-in-dambovita-pe-21-decembrie-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/evenimente-importante-in-dambovita-pe-21-decembrie-2026</guid>
+            <category><![CDATA[Azi in Targoviste]]></category>
+            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Târgoviște a marcat 178 de puncte în partida cu SFSports București]]></title>
             <description><![CDATA[CS Universitar Târgoviște a câștigat cu 148 de puncte diferență la CSS Ioan Valerian, în Liga 1 masculin.]]></description>
@@ -22,7 +41,17 @@
             <category><![CDATA[decembrie 2026]]></category>
             <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/targoviste-178-sfsports-30-baschet-20-decembrie.webp" length="0" type="image/jpeg"/>
-        </item><item>
+        </item>
+        <item>
+            <title><![CDATA[Cultura în sărbătoare: Evenimentele cheie din Târgoviște pe 20 decembrie 2026]]></title>
+            <description><![CDATA[Pe 20 decembrie 2026, Târgoviște devine un centru al activităților culturale, cu evenimente variate pentru toate vârstele, de la daruri de la Moș Crăciun, competiții sportive la concerte electrizante, toate contribuind la atmosfera festivă.]]></description>
+            <link>https://edambovita.ro/post/cultura-in-sarbatoare-evenimentele-cheie-din-targoviste-pe-20-decembrie-2026</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/cultura-in-sarbatoare-evenimentele-cheie-din-targoviste-pe-20-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/5/5b/Targoviste_city_hall_2.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
             <title><![CDATA[Târgoviște aprobă etapa tehnică pentru modernizarea Grădiniței nr. 12]]></title>
             <description><![CDATA[Proiectul prevede consolidare și echipare, pentru 50 de utilizatori; durata estimată de execuție este de 13 luni.]]></description>
             <link>https://edambovita.ro/post/targoviste-gradinita-12-reabilitare-indicatori-aprobati</link>
@@ -169,42 +198,6 @@
             <guid isPermaLink="true">https://edambovita.ro/post/evenimentele-zilei-de-14-decembrie-2026-in-dambovita</guid>
             <category><![CDATA[Azi in Targoviste]]></category>
             <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Elicopter MAI folosit la o acțiune rutieră în județul Dâmbovița]]></title>
-            <description><![CDATA[IPJ a anunțat supravegherea din aer în 9 decembrie; echipajele de pe șosele urmau să verifice abaterile semnalate.]]></description>
-            <link>https://edambovita.ro/post/dambovita-trafic-supraveghere-elicopter-9-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/dambovita-trafic-supraveghere-elicopter-9-decembrie-2026</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/dambovita-trafic-supraveghere-elicopter-9-decembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Cultura la Târgoviște: Evenimente Cheie din 12 Decembrie 2026]]></title>
-            <description><![CDATA[Pe 12 decembrie 2026, Târgoviște a fost gazda unor evenimente culturale deosebite, incluzând proiecții de film, concerte de Crăciun și expoziții, toate menite să îmbogățească viața artistică a comunității.]]></description>
-            <link>https://edambovita.ro/post/cultura-la-targoviste-evenimente-cheie-din-12-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/cultura-la-targoviste-evenimente-cheie-din-12-decembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/5/5b/Targoviste_city_hall_2.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente notabile în Dâmbovița pe 12 decembrie 2026]]></title>
-            <description><![CDATA[Pe 12 decembrie 2026, județul Dâmbovița a fost martorul unor incidente importante, inclusiv un accident pe DN 72 și o avertizare de cod galben pentru vreme severă. Detalii despre aceste evenimente și impactul lor asupra comunității.]]></description>
-            <link>https://edambovita.ro/post/evenimente-notabile-in-dambovita-pe-12-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/evenimente-notabile-in-dambovita-pe-12-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele relevante din Dâmbovița pe 11 decembrie 2026]]></title>
-            <description><![CDATA[Pe 11 decembrie 2026, județul Dâmbovița a fost scena unor evenimente importante, de la un incendiu în Târgoviște la protestul elevilor din Titu și măsuri de siguranță pentru sezonul sărbătorilor. Iată un rezumat al principalelor noutăți.]]></description>
-            <link>https://edambovita.ro/post/evenimentele-relevante-din-dambovita-pe-11-decembrie-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/evenimentele-relevante-din-dambovita-pe-11-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targoviste]]></category>
-            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/19/Curtea-domneasca-Targoviste-aerial-view.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
