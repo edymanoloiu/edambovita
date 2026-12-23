@@ -9,9 +9,20 @@
             <link>https://edambovita.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 19:05:02 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 15:05:36 GMT</lastBuildDate>
         <atom:link href="https://edambovita.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Un post de asistent medical comunitar la Odobești: calendarul concursului din ianuarie 2027]]></title>
+            <description><![CDATA[Primăria primește candidaturi până pe 11 ianuarie, ora 15:00. Concursul include selecția dosarelor, probă scrisă și interviu.]]></description>
+            <link>https://edambovita.ro/post/odobesti-concurs-asistent-medical-comunitar-2027</link>
+            <guid isPermaLink="true">https://edambovita.ro/post/odobesti-concurs-asistent-medical-comunitar-2027</guid>
+            <category><![CDATA[Odobești]]></category>
+            <category><![CDATA[locuri de muncă]]></category>
+            <category><![CDATA[Dâmbovița]]></category>
+            <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/odobesti-concurs-asistent-medical-comunitar-2027.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Un proiect de introducere a unui teren în intravilan, consultat la Odobești]]></title>
             <description><![CDATA[Locuitorii pot formula observații în 30 de zile de la 22 decembrie 2026, la primăria comunei.]]></description>
@@ -190,16 +201,6 @@
             <category><![CDATA[Știri locale]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/drumuri-dambovita-program-saptamana-14-20-decembrie.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Programarea la Casa de Pensii Dâmbovița: ce trebuie pregătit înainte de vizită]]></title>
-            <description><![CDATA[Persoanele cu rezervare în portalul CNPP au prioritate la intervalul ales. Pentru cine nu are cont, instituția națională explică trei căi de înregistrare.]]></description>
-            <link>https://edambovita.ro/post/programare-cnpp-dambovita-prioritate-casa-pensii-2026</link>
-            <guid isPermaLink="true">https://edambovita.ro/post/programare-cnpp-dambovita-prioritate-casa-pensii-2026</guid>
-            <category><![CDATA[Dâmbovița]]></category>
-            <category><![CDATA[Servicii publice]]></category>
-            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/casa-pensii-dambovita-programari-online-2026.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
